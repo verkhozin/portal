@@ -1,0 +1,49 @@
+name: Portal
+
+options:
+  bundleIdPrefix: com.verkh
+  deploymentTarget:
+    macOS: "14.0"
+  developmentLanguage: en
+  createIntermediateGroups: true
+  groupSortPosition: top
+  generateEmptyDirectories: true
+
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    SWIFT_STRICT_CONCURRENCY: minimal
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    PRODUCT_BUNDLE_IDENTIFIER: com.verkh.Portal
+    DEVELOPMENT_TEAM: ""
+    CODE_SIGN_STYLE: Automatic
+    ENABLE_HARDENED_RUNTIME: YES
+    COMBINE_HIDPI_IMAGES: YES
+    DEAD_CODE_STRIPPING: YES
+
+targets:
+  Portal:
+    type: application
+    platform: macOS
+    sources:
+      - path: Portal/Sources
+    resources:
+      - path: Portal/Resources/Assets.xcassets
+    info:
+      path: Portal/Resources/Info.plist
+      properties:
+        LSUIElement: true
+        LSMinimumSystemVersion: "14.0"
+        CFBundleName: $(PRODUCT_NAME)
+        CFBundleDisplayName: Portal
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        CFBundleExecutable: $(EXECUTABLE_NAME)
+        CFBundleIdentifier: $(PRODUCT_BUNDLE_IDENTIFIER)
+        CFBundlePackageType: $(PRODUCT_BUNDLE_PACKAGE_TYPE)
+        NSHumanReadableCopyright: ""
+    entitlements:
+      path: Portal/Resources/Portal.entitlements
+      properties:
+        com.apple.security.app-sandbox: false
