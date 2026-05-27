@@ -6,6 +6,10 @@
 
 <p align="center">Picture-in-Picture for any part of your screen — not just video.</p>
 
+<p align="center">
+  <img src="docs/portalDemo.gif" alt="Portal demo" width="600" />
+</p>
+
 Select any rectangle from any window on your Mac, and Portal pins it as a live, floating overlay that keeps updating even when the source is hidden behind other windows, on a different Space, or behind a fullscreen app.
 
 macOS has PiP for video. Portal is PiP for everything.
