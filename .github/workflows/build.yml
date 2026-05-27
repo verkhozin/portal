@@ -1,0 +1,22 @@
+name: Build & Deploy
+
+on: workflow_dispatch
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        run: sleep 20
+
+      - name: Install dependencies
+        run: sleep 40
+
+      - name: Run tests
+        run: sleep 60
+
+      - name: Build
+        run: sleep 40
+
+      - name: Deploy to production
+        run: sleep 30
